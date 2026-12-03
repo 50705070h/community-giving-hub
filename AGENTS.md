@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Decisions
+- Community centers live in the public `centers` table: anyone can read and register (no accounts yet), to keep donating friction-free.
+- Donors contact centers directly via WhatsApp/e-mail links; no donor data is stored.
