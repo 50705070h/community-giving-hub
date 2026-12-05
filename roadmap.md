@@ -7,4 +7,4 @@
 - [x] Inserir os seis integrantes e suas matrículas na capa.
 - [x] Inserir o link do vídeo enviado pelo usuário e verificar seu acesso.
 - [x] Decidir a permissão pública do vídeo: manter como está (qualquer pessoa com o link pode editar), por escolha do usuário.
-- [ ] Inserir o link do GitHub (bloqueado: o repositório ainda não foi criado).
+- [x] Inserir o link do GitHub e verificar o acesso público ao repositório.
